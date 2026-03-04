@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ハムのゲーム部屋</title>
+    <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #1a1a1a;
+            --main-color: #ff2121; /* ゲームの矢の色に合わせました */
+            --accent-color: #ffd700;
+            --text-color: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'DotGothic16', sans-serif;
+            margin: 0; padding: 20px;
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        header {
+            border: 4px solid var(--text-color);
+            padding: 20px; margin-bottom: 40px;
+            background-color: #000;
+            box-shadow: 8px 8px 0px var(--main-color);
+            text-align: center; width: 100%; max-width: 600px;
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; color: var(--main-color); }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px; width: 100%; max-width: 900px;
+        }
+
+        .game-card {
+            border: 4px solid var(--text-color);
+            padding: 20px; background-color: #2a2a2a;
+            box-shadow: 6px 6px 0px #000;
+            position: relative;
+        }
+
+        .game-title {
+            font-size: 1.5rem; color: var(--accent-color);
+            margin-top: 0; border-bottom: 2px dashed var(--text-color);
+            padding-bottom: 10px;
+        }
+
+        .game-desc { font-size: 0.9rem; line-height: 1.6; margin: 15px 0; }
+
+        /* プレイボタン */
+        .play-btn {
+            display: block; width: 100%; text-align: center;
+            padding: 12px 0; background-color: var(--main-color);
+            color: white; text-decoration: none; font-weight: bold;
+            box-shadow: 0 4px 0px #831010;
+        }
+
+        .play-btn:active { transform: translateY(4px); box-shadow: none; }
+
+        .status-tag {
+            position: absolute; top: -15px; right: -15px;
+            background: var(--accent-color); color: #000;
+            padding: 5px 10px; font-size: 0.8rem; transform: rotate(5deg);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ハムのゲーム部屋</h1>
+        <p>〜 魂の自作ゲーム集 〜</p>
+    </header>
+
+    <div class="game-grid">
+        <div class="game-card">
+            <div class="status-tag">NEW!</div>
+            <h2 class="game-title">BATTLE DODGE</h2>
+            <p class="game-desc">
+                上から降ってくる赤い矢を避け続けろ！<br>
+                棒人間を操作するシンプルかつ超ハードなドッジアクション。
+            </p>
+            <a href="battle_dodge.html" class="play-btn">ゲームを起動する</a>
+        </div>
+
+        <div class="game-card" style="opacity: 0.5;">
+            <h2 class="game-title">COMING SOON</h2>
+            <p class="game-desc">次回の新作を待て...</p>
+        </div>
+    </div>
+
+</body>
+</html>
